@@ -21,3 +21,6 @@ To understand and implement Git version control operations by creating an indivi
 
 ## Result
 Successfully performed Git version control operations using Git and GitHub.
+## Feature Update
+
+This section demonstrates updating the README file using a feature branch.s
